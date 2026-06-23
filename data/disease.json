@@ -1,0 +1,13 @@
+[
+{
+"name":"Diabetes",
+"category":"Endocrine",
+"definition":"High blood sugar disorder"
+},
+
+{
+"name":"Asthma",
+"category":"Respiratory",
+"definition":"Airway inflammation disorder"
+}
+]
